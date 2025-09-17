@@ -1,0 +1,37 @@
+.section3 {
+  padding: 20px;
+}
+
+.section3 h1 {
+  font-size: 17px;
+}
+
+.usersReviews {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+.userReview {
+  margin: 20px;
+  width: 300px;
+}
+
+.userStars {
+  display: flex;
+}
+
+.userStars svg {
+  fill: orange;
+}
+
+.userComment span {
+  font-size: 14px;
+}
+
+@media screen and (max-width: 775px) {
+  .usersReviews {
+    justify-content: center;
+  }
+}

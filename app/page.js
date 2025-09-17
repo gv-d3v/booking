@@ -1,11 +1,8 @@
-import Image from "next/image";
-import React from "react";
-import SearchBar from "./searchbar/SearchBar";
+import React from 'react'
+import HomeContent from './components/HomeContent'
 
 export default function Home() {
   return (
-    <React.Fragment>
-   
-    </React.Fragment>
-  );
+    <HomeContent/>
+  )
 }

@@ -1,0 +1,85 @@
+.dropdown-menu.destination {
+  overflow: hidden;
+  background-color: #fff;
+  padding: 0;
+  position: absolute;
+  margin-left: auto;
+  margin-right: auto;
+  left: 0;
+  right: 0;
+  text-align: center;
+  width: 700px;
+}
+
+.dropdown-menu.destination svg {
+  width: 700px;
+  height: 400px;
+}
+
+.whole-map {
+  fill: rgba(100, 100, 100, 0.5);
+}
+
+.geography:hover {
+  fill: rgba(255, 182, 85, 1);
+  cursor: pointer;
+}
+.geography.active {
+  fill: rgba(255, 182, 85, 1);
+  cursor: pointer;
+}
+
+.marker-text {
+  fill: black;
+  pointer-events: none;
+  font-size: 30px;
+  stroke: none;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.country-ul {
+  padding: 5px;
+}
+
+.dropdown-menu.destination.list {
+  width: 150px;
+  max-height: 500px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  left: -340px;
+}
+
+@media screen and (max-width: 1024px) {
+  .dropdown-menu.destination.list {
+    left: -310px;
+  }
+}
+@media screen and (max-width: 924px) {
+  .dropdown-menu.destination.list {
+    left: -250px;
+  }
+}
+@media screen and (max-width: 824px) {
+  .dropdown-menu.destination.list {
+    left: -200px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .dropdown-menu.destination.list {
+    left: -270px;
+  }
+  .dropdown-menu.destination,
+  .dropdown-menu.destination svg {
+    width: 400px;
+    top: 42px;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .dropdown-menu.destination.list {
+    left: 10px;
+    margin-left: 0;
+  }
+}

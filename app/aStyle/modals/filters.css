@@ -1,0 +1,193 @@
+.modal-container.filter {
+  height: 80%;
+  width: 80%;
+  margin-top: 80px;
+}
+
+.price-filter {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.modal-container.filter h2 {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.price-filter h1 {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.price-filter input {
+  margin-left: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 50px;
+  padding: 5px;
+  background-color: white;
+  width: 150px;
+  text-align: center;
+  padding: 2px;
+}
+
+.price-filter input:focus,
+.price-filter input:focus-visible {
+  box-shadow: none;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  outline: none;
+  caret-color: black;
+}
+
+.modal-container.filter .amenities h1 {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modal-container.filter .amenities .amenities-row {
+  margin-top: 0px;
+}
+
+/*BUTTON*/
+.filter-button {
+  background-color: var(--orange);
+  font-size: 18px;
+  padding: 8px 20px;
+  border-radius: 20px;
+  display: block;
+  /*margin: auto 20px 20px auto*/
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+}
+
+.filter-button.clear {
+  left: 30px;
+  right: auto;
+  background-color: var(--red);
+}
+
+.filter-button:hover {
+  scale: 1.05;
+}
+
+.filters-bar {
+  width: 100%;
+  padding: 60px 20px 0px 20px;
+  display: flex;
+}
+
+.filters-balloon {
+  background-color: var(--blue);
+  margin-top: 10px;
+  margin-right: 10px;
+  display: flex;
+  border-radius: 40px;
+}
+
+.filters-balloon span {
+  margin: auto;
+  margin: 10px 10px 10px 20px;
+  cursor: pointer;
+}
+
+.filters-balloon button {
+  margin-right: 15px;
+  color: red;
+}
+
+.filters-balloon.clear {
+  background-color: var(--red);
+}
+.filters-balloon.clear span {
+  margin-right: 20px;
+}
+
+.filters-balloon.mobile-show {
+  margin-left: auto;
+  margin-top: 50px;
+  width: 50%;
+}
+.filters-balloon.mobile-show span {
+  width: 100%;
+  text-align: center;
+}
+
+@media screen and (min-width: 750px) {
+  .filters-balloon.mobile-show {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1052px) {
+  .modal-container.filter .amenities {
+    margin-bottom: 80px;
+  }
+  .modal-container.filter {
+    height: fit-content;
+  }
+}
+
+@media screen and (max-width: 970px) {
+  .modal-container.filter .amenities h1 {
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .modal-container.filter {
+    margin-top: 120px;
+  }
+  .filter-button-container {
+    display: flex;
+  }
+  .filter-button.clear {
+    left: auto;
+  }
+  .filter-button {
+    margin: auto;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .modal-container.filter {
+    margin-top: 10px;
+    z-index: 2;
+    width: 90%;
+    height: auto;
+    overflow: scroll;
+    margin-bottom: 10px;
+  }
+
+  .modal-container.filter .amenities h1 {
+    margin-bottom: 10px;
+  }
+
+  /*BUTTON*/
+  .filter-button {
+    position: relative;
+    margin-left: auto;
+  }
+}
+@media screen and (max-width: 450px) {
+  .price-filter input {
+    width: 120px;
+  }
+  .filter-button {
+    right: auto;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (max-width: 362px) {
+  .price-filter input {
+    width: 80px;
+  }
+}

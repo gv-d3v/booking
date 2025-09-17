@@ -1,0 +1,28 @@
+.no-accomm-found {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  height: 180px
+  
+}
+
+.no-accomm-found span, .no-accomm-found button {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.no-accomm-found button{
+    margin-top: 20px;
+    background-color: rgba(96, 171, 194, 0.8);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.no-accomm-found button:hover{
+    background-color: rgba(96, 171, 194, 0.7);
+}

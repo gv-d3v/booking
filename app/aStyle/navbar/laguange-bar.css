@@ -1,0 +1,52 @@
+.dropdown-menu.laguange {
+  right: 110px;
+}
+
+.dropdown-menu.laguange ul li {
+  display: flex;
+}
+
+.dropdown-menu.laguange ul li img {
+  height: 20px;
+  width: 20px;
+  margin-right: 10px;
+}
+
+.navbar-laguange {
+  margin-left: auto;
+  width: auto;
+  display: flex;
+  height: 40px;
+  margin-top: 10px;
+  margin-right: 30px;
+}
+
+.laguange-icon {
+  height: 25px;
+  width: 25px;
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-right: 10px;
+}
+
+.navbar-laguange span {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+@media screen and (max-width: 824px) {
+  .navbar-laguange {
+    margin-right: 20px;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .navbar-laguange {
+    margin-right: 0px;
+  }
+  .navbar-laguange span {
+    display: none;
+  }
+  .dropdown-menu.laguange{
+right: 20px;
+}}

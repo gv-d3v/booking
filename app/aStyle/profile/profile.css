@@ -1,0 +1,106 @@
+.profile-container {
+  padding-top: 100px;
+  margin-left: 50px;
+  margin-right: 50px;
+  display: flex;
+}
+
+.profile-info {
+  padding-bottom: 20px;
+}
+
+.profile-info img {
+  margin: auto;
+}
+
+.profile-side-bar {
+  width: 20%;
+  padding: 20px;
+  height: 100vh;
+  text-align: center;
+}
+
+.profile-content {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.2);
+  width: 80%;
+  min-height: 100vh;
+  margin-bottom: 20px;
+}
+
+.profile-side-menu .active {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0px 0px -5px rgba(0, 0, 0, 0.2);
+}
+
+.profile-content-header {
+  font-size: 20px;
+  padding: 25px 30px;
+  position: absolute;
+}
+
+.reservations-list {
+  margin: 80px 50px;
+}
+
+.reservation {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.reservation > * {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.reservation img {
+  margin-right: 20px;
+}
+
+.reservation span {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.reservation button {
+  width: 90px;
+  height: 50px;
+  background-color: var(--orange);
+  border-radius: 10px;
+  margin-left: auto;
+}
+
+.empty-state-message {
+  display: flex;
+}
+
+.empty-state-message p {
+  margin: auto;
+  margin-top: 100px;
+}
+
+@media screen and (max-width: 750px) {
+  .mobile-hide {
+    display: none;
+  }
+
+  .profile-container {
+    margin: auto;
+  }
+  .reservations-list {
+    margin: 80px 10px;
+  }
+  .reservation img {
+    margin-right: 0px;
+  }
+  .reservation-name {
+    font-size: 15px;
+  }
+  .profile-content {
+    width: 100%;
+    margin: auto;
+    border: none;
+  }
+}

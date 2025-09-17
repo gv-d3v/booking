@@ -1,0 +1,57 @@
+.test-container {
+  padding-top: 200px;
+}
+
+.input-container {
+  padding: 10px 5px;
+}
+
+.input-container label {
+  font-size: 13px;
+}
+
+.input-container input {
+  border: solid 1px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 10px;
+}
+
+.input-container input {
+  padding: 2px 5px;
+  font-size: 14px;
+}
+
+.logged-in-msg-cont {
+  display: flex;
+}
+
+.logged-in-msg {
+  margin: 50px auto auto auto;
+}
+
+.logged-in-msg.reg {
+  margin-top: 100px;
+}
+
+.modal-container.login img,
+.modal-container.register img {
+  margin-bottom: 15px;
+}
+.cred-label {
+  margin-left: auto;
+  width: min-content;
+  margin-right: auto;
+}
+
+@keyframes fadeInAnimation {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

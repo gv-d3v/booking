@@ -1,0 +1,100 @@
+@import "./accomm-page.css";
+@import "./slider.css";
+@import "./amenities.css";
+@import "./reviews.css";
+
+.home-container {
+  display: inline-block;
+  padding-top: 60px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+.home-container.move {
+  padding-top: 0px;
+}
+
+.box {
+  width: 300px;
+  height: 220px;
+  margin: 10px;
+  border-radius: 5px;
+  position: relative;
+  box-shadow: 1px 1px 5px black;
+  cursor: pointer;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  border-radius: 5px;
+}
+
+.box span {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 1px 5px;
+  color: white;
+  width: 100%;
+  position: absolute;
+}
+
+.box span.name {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+.box span.place {
+  bottom: 0;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  text-align: right;
+}
+
+.blur-custom {
+  filter: blur(1px);
+}
+
+.pagination-controls {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.pagination-buttons {
+  margin-left: auto;
+  margin-right: auto;
+  background-color: var(--orange);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 50px;
+  padding: 5px;
+}
+.pagination-controls .prev-button {
+  margin-right: 20px;
+  margin-left: 5px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+.pagination-controls .next-button {
+  margin-left: 20px;
+  margin-right: 5px;
+  padding-right: 20px;
+}
+
+.pagination-controls .next-button:hover {
+  text-shadow: 1px white;
+}
+
+.pagination-controls :nth-child(-n + 2) {
+  border-right: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.pagination-info {
+  padding-right: 20px;
+}
+
+@media screen and (max-width: 750px) {
+  .home-container {
+    padding-top: 101px;
+  }
+}

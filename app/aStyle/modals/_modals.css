@@ -1,0 +1,124 @@
+@import "./login.css";
+@import "./filters.css";
+@import "./booking.css";
+
+.cancel-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent */
+  z-index: 2;
+}
+
+.modal-container {
+  background-color: white;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  width: 300px;
+  border: solid 1px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+  animation: fadeInAnimation ease 0.4s;
+  user-select: none;
+}
+
+.modal-container.login {
+  height: 370px;
+}
+
+.modal-container.login.error {
+  height: 430px;
+}
+
+.modal-container.register {
+  height: 490px;
+}
+
+.modal-container.register.error {
+  height: 550px;
+}
+
+.modal-container.login,
+.modal-container.register {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-container.login.show,
+.modal-container.register.show,
+.modal-container.filter.show,
+.modal-container.booking.show {
+  visibility: visible !important;
+  opacity: 1;
+}
+
+.modal-container p {
+  font-size: 18px;
+}
+
+.modal-body {
+  margin-top: 100px;
+  display: flex;
+}
+
+@media screen and (max-width: 750px) {
+  .modal-container.booking {
+    width: 95%;
+    height: 90%;
+    max-height: 95%;
+    top: -21px;
+  }
+
+  .modal-body {
+    display: grid;
+    margin: auto;
+    height: 100%;
+  }
+
+  .modal-body-edit {
+    margin: auto;
+    height: 100%;
+  }
+
+  .box-link {
+    margin: auto;
+  }
+  .reservation-container.view {
+    margin-bottom: auto !important;
+    margin-top: 0px;
+  }
+
+  .reservation-row div {
+    margin-right: auto;
+  }
+
+  .modal-actions {
+    display: flex;
+  }
+
+  .reservation-row-spec {
+    margin-bottom: auto;
+  }
+  .modal-body .modal-actions button {
+    position: relative !important;
+    width: 130px;
+    margin: auto;
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+
+  .modal-body-edit .modal-actions button {
+    width: 130px;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,294 @@
+.accomm-page {
+  padding: 60px 20px;
+}
+
+.accomm-page-h2 {
+  font-size: 2.5rem;
+  padding: 1rem;
+  color: rgba(0, 0, 0, 1);
+}
+
+.section1 {
+  display: flex;
+}
+
+.section1 .left-section {
+  width: 50%;
+}
+
+.section1 .right-section {
+  width: 50%;
+  margin-left: 20px;
+  height: 500px;
+  text-align: center;
+}
+
+/*RATING*/
+.accomm-rating {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  display: flex;
+  padding: 20px 0px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.stars {
+  display: flex;
+  border-right: 1px solid rgba(0, 0, 0, 0.2);
+  margin: auto;
+  width: 33%;
+  padding: 0px 20px;
+}
+
+.stars img {
+  height: 50px;
+  width: 50px;
+  margin-top: 8px;
+  margin-right: 10px;
+  margin-left: auto;
+}
+
+.stars span {
+  font-size: 40px;
+  margin-right: auto;
+}
+
+.reviews {
+  border-right: 1px solid rgba(0, 0, 0, 0.2);
+  width: 34%;
+  margin: auto;
+  padding: 0px 20px;
+}
+
+.review-span-div {
+  margin-right: auto;
+  margin-left: auto;
+  display: table;
+}
+
+.reviews span {
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+.reviews img {
+  height: 20px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.price {
+  width: 33%;
+  margin: auto;
+  padding: 0px 20px;
+  display: flex;
+}
+
+.price img {
+  width: 33%;
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.price span {
+  font-size: 30px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.price .small-text {
+  font-size: 10px;
+  margin-top: 24px;
+}
+
+.placing {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.destination,
+.rooms,
+.guests,
+.children,
+.pets {
+  padding: 30px 10px 0px 10px;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.destination img,
+.rooms img,
+.guests img,
+.children img,
+.pets img {
+  height: 35px;
+  width: 35px;
+  margin-right: 10px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.destination img {
+  margin-left: auto;
+}
+
+.guests img,
+.children img {
+  width: 70px;
+}
+
+.destination span,
+.rooms span,
+.guests span,
+.children span,
+.children-span-div,
+.pets-span-div {
+  margin-top: auto;
+  margin-bottom: auto;
+  text-align: center;
+}
+.destination span {
+  margin-right: auto;
+}
+.children-span-div,
+.pets-span-div {
+  display: grid;
+}
+
+.description {
+  padding: 20px 0px;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 210px;
+  overflow-y: auto;
+}
+
+.reserve-button {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: var(--pink);
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.474);
+  font-size: 20px;
+  z-index: 2;
+}
+.reserve-button:hover {
+  transition: scale 0.1s ease;
+  scale: 1.1;
+  background-color: var(--pink-light);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+}
+
+@media screen and (max-width: 1246px) {
+  .rooms,
+  .guests,
+  .children,
+  .pets {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .description {
+    height: 140px;
+  }
+
+  .stars img {
+    height: 35px;
+    width: 35px;
+    margin-right: 5px;
+  }
+
+  .stars span {
+    font-size: 30px;
+  }
+
+  .reviews span {
+    font-size: 22px;
+  }
+
+  .price img {
+    width: 35px;
+    height: 35px;
+    margin-right: 5px;
+  }
+
+  .price span {
+    font-size: 27px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .stars img {
+    height: 25px;
+    width: 25px;
+    margin-right: 5px;
+  }
+
+  .stars span {
+    font-size: 23px;
+  }
+
+  .reviews span {
+    font-size: 17px;
+  }
+
+  .price img {
+    width: 25px;
+    height: 25px;
+    margin-right: 5px;
+  }
+
+  .price span {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .accomm-page {
+    padding: 90px 20px;
+  }
+  .section1 {
+    display: block;
+  }
+
+  .section1 .left-section {
+    width: 100%;
+  }
+
+  .section1 .right-section {
+    width: 100%;
+    margin-top: 20px;
+    margin-left: 0px;
+  }
+  .description,
+  .section1 .right-section {
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 415px) {
+  .accomm-page h2 {
+    text-align: center;
+  }
+  .stars,
+  .price {
+    display: block;
+  }
+
+  .stars img,
+  .stars span,
+  .price img,
+  .price span {
+    margin: auto;
+  }
+}

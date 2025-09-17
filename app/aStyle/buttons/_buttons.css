@@ -1,0 +1,49 @@
+@import "./side-menu-button.css";
+@import "./view-button.css";
+@import "./filter-button.css";
+
+.orange-buttons {
+  display: flex;
+  margin-top: 15px;
+}
+
+.orange-button {
+  border-radius: 10px;
+  padding: 8px 16px;
+  margin-left: auto;
+  background-color: rgba(255, 182, 85, 1) !important;
+}
+
+.default-button {
+  margin-left: 5px;
+  margin-top: auto;
+  margin-bottom: auto;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.orange-button:hover,
+.default-button:hover {
+  scale: 1.05;
+}
+
+.exit-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.orange-button.ok {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+
+@media screen and (max-width: 750px) {
+  .orange-button:hover,
+  .default-button:hover,
+  .reserve-button:hover {
+    scale: 1 !important;
+  }
+}

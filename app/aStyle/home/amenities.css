@@ -1,0 +1,93 @@
+.section2 {
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.section2 h1 {
+  font-size: 17px;
+  /* text-align: center;
+  margin-bottom: 40px;*/
+}
+
+.amenities-col {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 0 20px 0px 20px;
+}
+
+.amenities-row {
+  display: flex;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.amenities-checkbox-container {
+  width: 200px;
+  display: flex;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.amenities-checkbox-container input {
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.amenities-checkbox-container label {
+  display: flex;
+  cursor: pointer;
+}
+
+.amenities-checkbox-container label svg {
+  margin-right: 5px;
+  fill: var(--dark);
+}
+
+.section2 .no-amenities {
+  margin: auto;
+  margin-top: 40px;
+}
+
+@media screen and (max-width: 970px) {
+  .amenities-row {
+    display: inline-grid;
+    margin-left: auto;
+    margin-right: auto;
+    width: 33%;
+  }
+  .amenities-checkbox-container {
+    margin-top: 10px;
+    margin-left: 50px;
+    margin-right: auto;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .amenities-row {
+    width: 50%;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .section2 {
+    margin-top: 0px;
+  }
+  .amenities-checkbox-container label {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .amenities-checkbox-container {
+    margin-left: 20px;
+  }
+}
+@media screen and (max-width: 540px) {
+  .amenities-row {
+    width: 100%;
+    margin-left: auto;
+  }
+}

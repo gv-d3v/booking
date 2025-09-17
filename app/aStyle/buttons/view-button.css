@@ -1,0 +1,30 @@
+.view-button {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: 50px;
+    width: 100px;
+    background-color: rgba(0, 0, 0, 0.3);
+    box-shadow: 1px 1px 5px black;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    color: white;
+    text-shadow: 2px 2px 2px black;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s 0.1s, opacity 0.1s linear;
+  }
+  
+  .view-button.show {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 0.1s linear;
+  }
+  .view-button.show:hover {
+    scale: 1.1;
+    transition: scale 0.2s ease-in-out;
+  }
+  

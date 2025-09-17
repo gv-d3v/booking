@@ -1,0 +1,22 @@
+span,
+input::placeholder,
+li,
+button {
+  font-family: "LXGW WenKai TC", cursive !important;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+p {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
